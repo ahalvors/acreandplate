@@ -1,11 +1,11 @@
 # Acre & Plate - Status
 
-**Last Updated:** November 27, 2026  
+**Last Updated:** November 28, 2026  
 **Build Status:** ✅ Passing
 
 ## Site Statistics
 
-- **Total Ranches:** 116
+- **Total Ranches:** 117
 - **Beyond Beef Farms:** 2 (kept out of the ranch count and state hubs)
 - **Ranch Contact Sheet:** 28 of 38 have public business emails (74%)
 - **Active Deals:** 3
@@ -27,7 +27,7 @@
 - **Kansas Ranches:** 2
 - **Kentucky Ranches:** 2
 - **Louisiana Ranches:** 1
-- **Maine Ranches:** 1
+- **Maine Ranches:** 2
 - **Maryland Ranches:** 2
 - **Massachusetts Ranches:** 2
 - **Michigan Ranches:** 2
@@ -65,7 +65,7 @@
 - **Wisconsin Ranches:** 2
 - **Wyoming Ranches:** 3
 - **Ohio Ranches:** 2
-- **Total Pages:** 209 public URLs in `sitemap.xml`
+- **Total Pages:** 210 public URLs in `sitemap.xml`
 
 ## Pages Built
 
@@ -178,6 +178,7 @@
 - ✅ Pacific Rogue Wagyu (OR)
 - ✅ Alderspring Ranch (ID)
 - ✅ Pure Akaushi (ID)
+- ✅ Heartstone Farms (ME)
 - ✅ Darlington Ranch Co. (MT)
 - ✅ Arizona Grass Raised Beef (AZ)
 - ✅ Parker Pastures (CO)
@@ -534,3 +535,4 @@ Contact sheet for Featured Ranch outbound drip campaign. Contains verified busin
 To add a ranch, see `ADDING_A_PAGE.md`.  
 To add a deal, see `ADDING_A_DEAL.md`.  
 For Featured Ranch setup, see `FEATURED.md` (or `/featured/` page).
+- 📅 **Nov 28, 2026 PT nightly ship:** Added **Heartstone Farms** (Charleston, ME) — second Maine listing: Farmer Dan Kaplan's farm selling all-natural beef raised without antibiotics or growth hormones on rotationally grazed pasture (500 acres per its About page), shipped frozen via FedEx to 27 states. Gaps: beef breed not named, not certified organic (per FAQ), site also sells partner-farm pork/poultry/seafood, no beef prices recorded, multiple phone numbers on site (used 207-897-1780). Re-checked two stalest listings (Certified Piedmontese, Whispering Pines Ranch; last_checked 2026-11-28): whisperingpinesranchllc.com loads (200); Certified Piedmontese's listed URL (piedmontese.com) loads (200) and is live. Re-verified all 3 deals (Long Hill $180, Mossyrock $395, Oreganic $199). Prime rib board refreshed: USDA retail bone-in regular conventional $12.91/lb, report date 2026-11-27 (unchanged from prior run). Total: 117 ranches, 3 deals, 210 sitemap URLs.

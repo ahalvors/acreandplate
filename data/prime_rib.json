@@ -2266,7 +2266,7 @@
     {
      "title": "10.25 pounds",
      "price": 316.62,
-     "available": true,
+     "available": false,
      "lb_low": 10.25,
      "lb_high": 10.25,
      "per_lb_low": 30.89,
@@ -2474,6 +2474,6 @@
    "checked": "2026-11-28"
   }
  ],
- "generated_at": "2026-11-28T04:31:22+00:00",
+ "generated_at": "2026-11-28T20:33:50-08:00",
  "errors": []
 }
