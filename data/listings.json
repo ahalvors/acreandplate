@@ -386,7 +386,7 @@
       "phone": "800-414-3487",
       "featured": true,
       "description": "Grass-finished, Non-GMO verified. Lean and tender without relying on fatty marbling. Raised on family ranches across the Midwest.",
-      "last_checked": "2026-10-03"
+      "last_checked": "2026-11-28"
     },
     {
       "slug": "mahanaim-dexter",
@@ -1198,7 +1198,7 @@
       "phone": "608-963-2385",
       "note": "USDA processed beef shares with custom cuts. Deposit-based ordering ($10/lb hanging weight). Beef processed within 48-72 hours of butcher date. Contact via email riley@whisperingpinesranchllc.com for orders and cut sheets.",
       "description": "Family-owned ranch in Shiawassee County raising Full-blood Wagyu and Belted Galloway cattle on open pastures. Pasture-raised with natural diet, no hormones or growth hormones, low-stress environment. Rotational grazing for sustainable farming. USDA-processed beef delivered or available for pickup.",
-      "last_checked": "2026-10-03"
+      "last_checked": "2026-11-28"
     },
     {
       "slug": "wisconsin-meadows",
@@ -2665,6 +2665,27 @@
       "description": "Pure Akaushi is a family-run ranch in Boise, Idaho, raising 100% Fullblood Akaushi Wagyu cattle on regenerative pastures. The ranch emphasizes purity (no crossbreeding), integrity (no hormones or antibiotics), sustainability (regenerative practices), and limited-quantity harvests with hands-on stewardship.",
       "note": "Checked 2026-11-27 from pureakaushi.com (home, about, shop pages). The ranch says it raises cattle grass-fed and pasture-raised from start to finish with a limited herd. USDA certified, non-GMO, and humane treatment certified. Specific cuts and pricing are shown on the shop page; product details were not fully accessible during verification. The ranch mentions high levels of heart-healthy oleic acid and omega-3s. Located at 404 South 8th Street, Boise, Idaho 83702.",
       "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "heartstone-farm",
+      "name": "Heartstone Farms",
+      "url": "https://heartstonefarm.com/",
+      "state": "ME",
+      "city": "Charleston",
+      "genetics": "",
+      "breeds": [],
+      "products": [
+        "steaks",
+        "ground",
+        "roasts"
+      ],
+      "shipping": "Ships frozen via FedEx (1–2 day shipping) with dry ice to 27 states: AL, CT, DE, DC, FL, GA, IL, IN, KY, ME, MA, MD, MI, MO*, MS*, NC, NH, NJ, NY, OH, PA, RI, SC, TN, VA, VT, WV (*not all areas in MO and MS). Orders ship on Wednesdays. No farm pickup.",
+      "phone": "207-897-1780",
+      "email": "",
+      "featured": false,
+      "description": "Heartstone Farms is a Charleston, Maine farm founded by Dan Kaplan (Farmer Dan) that sells all-natural, pasture-raised beef shipped frozen to your door. The farm describes 500 acres of rotationally grazed pasture, no feedlots, and animals raised without antibiotics or growth hormones.",
+      "note": "Checked 2026-11-28 from heartstonefarm.com (home, about, FAQ, beef collection). Beef is described as all-natural, raised without antibiotics or growth hormones, on rotationally grazed pasture. The farm says it is not certified organic. Site also sells pork, poultry, and seafood from partner farms; beef breed is not named on the pages checked (breeds left empty). Beef cut prices were on the collection page but are not recorded here. Site lists several phone numbers; 207-897-1780 and 888-790-FARM appear on the beef collection page. Address: 128 Paine Rd, Charleston, ME 04422.",
+      "last_checked": "2026-11-28"
     }
   ]
 }
