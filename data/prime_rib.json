@@ -789,7 +789,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "john-henrys-meats",
@@ -934,7 +935,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "pacific-rogue-wagyu",
@@ -980,7 +982,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "five-marys-ranch",
@@ -1070,7 +1073,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-30"
   },
   {
    "slug": "five-marys-ranch",
@@ -1160,7 +1163,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-30"
   },
   {
    "slug": "grand-view-beef",
@@ -1206,7 +1209,8 @@
     }
    ],
    "price_note": "Pre-order: the listing is a $100 deposit; the ranch sets the final price by weighing each roast.",
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "oak-barn-beef",
@@ -1252,7 +1256,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "heartbrand-beef",
@@ -1276,7 +1281,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-30"
   },
   {
    "slug": "hawks-hill",
@@ -1399,7 +1404,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "hawks-hill",
@@ -1599,7 +1605,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "stemple-creek-ranch",
@@ -1700,7 +1707,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "starwalker-organic-farms",
@@ -1911,7 +1919,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "mariposa-ranch",
@@ -2287,7 +2296,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "sunset-ridge-beef",
@@ -2388,7 +2398,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "home-place-pastures",
@@ -2412,7 +2423,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-30"
   },
   {
    "slug": "koopmann-family-beef",
@@ -2436,7 +2447,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   },
   {
    "slug": "parker-pastures",
@@ -2471,9 +2483,27 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28"
+   "checked": "2026-11-28",
+   "stale": true
   }
  ],
- "generated_at": "2026-11-28T20:33:50-08:00",
- "errors": []
+ "generated_at": "2026-11-30T04:47:23+00:00",
+ "errors": [
+  "retail: need pdftotext (poppler-utils) or pypdf to read USDA PDFs",
+  "daily cutout: need pdftotext (poppler-utils) or pypdf to read USDA PDFs",
+  "prime cuts: need pdftotext (poppler-utils) or pypdf to read USDA PDFs",
+  "ranch john-henrys-meats: GET https://johnhenrys.net/products/prime-rib-bone-in.js failed: HTTP Error 429: Too Many Requests",
+  "ranch john-henrys-meats: GET https://johnhenrys.net/products/prime-rib-boneless.js failed: HTTP Error 429: Too Many Requests",
+  "ranch pacific-rogue-wagyu: GET https://www.pacificroguewagyu.com/products/prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
+  "ranch grand-view-beef: GET https://www.grandviewbeef.com/products/grass-fed-prime-rib-boneless.js failed: HTTP Error 429: Too Many Requests",
+  "ranch oak-barn-beef: GET https://oakbarnbeef.com/products/boneless-prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
+  "ranch hawks-hill: GET https://hawkshillranchwagyu.com/products/100-full-blood-wagyu-boneless-prime-rib.js failed: HTTP Error 429: Too Many Requests",
+  "ranch hawks-hill: GET https://hawkshillranchwagyu.com/products/100-full-blood-wagyu-bone-in-prime-rib.js failed: HTTP Error 429: Too Many Requests",
+  "ranch stemple-creek-ranch: GET https://stemplecreek.com/products/beef-prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
+  "ranch starwalker-organic-farms: GET https://starwalkerorganicfarms.com/products/prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
+  "ranch mariposa-ranch: GET https://mariposaranch.com/products/prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
+  "ranch sunset-ridge-beef: GET https://sunsetridgebeef.com/products/holiday-prime-rib-bone-in.js failed: HTTP Error 429: Too Many Requests",
+  "ranch koopmann-family-beef: GET https://koopmannfamilybeef.com/products/prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
+  "ranch parker-pastures: GET https://parkerpastures.com/products/whole-prime-rib-roast.js failed: HTTP Error 429: Too Many Requests"
+ ]
 }

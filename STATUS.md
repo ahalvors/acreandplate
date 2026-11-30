@@ -1,18 +1,18 @@
 # Acre & Plate - Status
 
-**Last Updated:** November 28, 2026  
+**Last Updated:** November 29, 2026  
 **Build Status:** ✅ Passing
 
 ## Site Statistics
 
-- **Total Ranches:** 117
+- **Total Ranches:** 118
 - **Beyond Beef Farms:** 2 (kept out of the ranch count and state hubs)
 - **Ranch Contact Sheet:** 28 of 38 have public business emails (74%)
 - **Active Deals:** 3
 - **Farmers Markets:** 3
 - **Butcher Shops:** 20
 - **Featured Ranch Placements:** 0 (feature ready, awaiting first subscribers)
-- **Wagyu Ranches:** 25
+- **Wagyu Ranches:** 26
 - **Akaushi Ranches:** 6
 - **Heritage Breeds:** 7
 - **Alabama Ranches:** 2
@@ -45,7 +45,7 @@
 - **Florida Ranches:** 2
 - **Idaho Ranches:** 2
 - **Mississippi Ranches:** 2
-- **Nevada Ranches:** 1
+- **Nevada Ranches:** 2
 - **New Hampshire Ranches:** 1
 - **New Jersey Ranches:** 1
 - **New Mexico Ranches:** 2
@@ -65,7 +65,7 @@
 - **Wisconsin Ranches:** 2
 - **Wyoming Ranches:** 3
 - **Ohio Ranches:** 2
-- **Total Pages:** 210 public URLs in `sitemap.xml`
+- **Total Pages:** 211 public URLs in `sitemap.xml`
 
 ## Pages Built
 
@@ -205,6 +205,7 @@
 - ✅ Stillwater Ranch (MT)
 - ✅ Home Place Pastures (MS)
 - ✅ Rafter 9 Ranch (NV)
+- ✅ Brough Ranch (NV)
 - ✅ Roseda Farm (MD)
 - ✅ Triple E Farms (WV)
 - ✅ Apple Creek Farm (ME)
@@ -536,3 +537,4 @@ To add a ranch, see `ADDING_A_PAGE.md`.
 To add a deal, see `ADDING_A_DEAL.md`.  
 For Featured Ranch setup, see `FEATURED.md` (or `/featured/` page).
 - 📅 **Nov 28, 2026 PT nightly ship:** Added **Heartstone Farms** (Charleston, ME) — second Maine listing: Farmer Dan Kaplan's farm selling all-natural beef raised without antibiotics or growth hormones on rotationally grazed pasture (500 acres per its About page), shipped frozen via FedEx to 27 states. Gaps: beef breed not named, not certified organic (per FAQ), site also sells partner-farm pork/poultry/seafood, no beef prices recorded, multiple phone numbers on site (used 207-897-1780). Re-checked two stalest listings (Certified Piedmontese, Whispering Pines Ranch; last_checked 2026-11-28): whisperingpinesranchllc.com loads (200); Certified Piedmontese's listed URL (piedmontese.com) loads (200) and is live. Re-verified all 3 deals (Long Hill $180, Mossyrock $395, Oreganic $199). Prime rib board refreshed: USDA retail bone-in regular conventional $12.91/lb, report date 2026-11-27 (unchanged from prior run). Total: 117 ranches, 3 deals, 210 sitemap URLs.
+- 📅 **Nov 29, 2026 PT nightly ship:** Added **Brough Ranch** (Wells, NV) — second Nevada listing: Five-generation Clover Valley family ranch (since 1947) raising Wagyu (at least 75% Wagyu, including breeding female "Moofin") and Angus cattle. Pasture-raised and grain-finished in the foothills of the East Humboldt Mountains. Founded Brough Ranch Beef in 2020 by Jordan and Kari Brough to sell heritage-raised meat directly to consumers. USDA-certified processing in Lewiston, Utah. Sells steaks, ground beef, roasts, jerky, hot dogs, quarter/half/whole beef. Ships nationwide and delivers across Nevada. Phone 775-407-0039. Nevada hub now shows 2 ranches (Rafter 9 Ranch + Brough Ranch). Wagyu hub shows 26 ranches (up from 25). Re-checked two stalest listings (Mossyrock Wagyu, Wisconsin Meadows; both last_checked 2026-10-04): mossyrockwagyu.com (200), wisconsinmeadows.com (200), both live and updated last_checked to 2026-11-29. Re-verified all 3 active deals still live with both prices: Long Hill 15 lb ground $180 (regular $195), Mossyrock WAGYU BBQ BOX $395 (regular $475), Oreganic Crockpot Comfort Box $199 (regular $229) — updated verified_at to 2026-11-29. Prime rib board refreshed via `scripts/update_prime_rib.py`: USDA retail sources failed (need pdftotext or pypdf); multiple ranch sources hit rate limits (429 Too Many Requests) — script kept prior values per design. Failed sources: retail PDFs, john-henrys-meats, pacific-rogue-wagyu, grand-view-beef, oak-barn-beef, hawks-hill, stemple-creek-ranch, starwalker-organic-farms, mariposa-ranch, sunset-ridge-beef, koopmann-family-beef. Total: 118 ranches, 3 deals, 211 sitemap URLs.
