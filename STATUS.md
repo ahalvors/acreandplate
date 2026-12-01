@@ -1,11 +1,11 @@
 # Acre & Plate - Status
 
-**Last Updated:** November 29, 2026  
+**Last Updated:** November 30, 2026  
 **Build Status:** ✅ Passing
 
 ## Site Statistics
 
-- **Total Ranches:** 118
+- **Total Ranches:** 119
 - **Beyond Beef Farms:** 2 (kept out of the ranch count and state hubs)
 - **Ranch Contact Sheet:** 28 of 38 have public business emails (74%)
 - **Active Deals:** 3
@@ -26,7 +26,7 @@
 - **Iowa Ranches:** 2
 - **Kansas Ranches:** 2
 - **Kentucky Ranches:** 2
-- **Louisiana Ranches:** 1
+- **Louisiana Ranches:** 2
 - **Maine Ranches:** 2
 - **Maryland Ranches:** 2
 - **Massachusetts Ranches:** 2
@@ -65,7 +65,7 @@
 - **Wisconsin Ranches:** 2
 - **Wyoming Ranches:** 3
 - **Ohio Ranches:** 2
-- **Total Pages:** 211 public URLs in `sitemap.xml`
+- **Total Pages:** 212 public URLs in `sitemap.xml`
 
 ## Pages Built
 
@@ -538,3 +538,4 @@ To add a deal, see `ADDING_A_DEAL.md`.
 For Featured Ranch setup, see `FEATURED.md` (or `/featured/` page).
 - 📅 **Nov 28, 2026 PT nightly ship:** Added **Heartstone Farms** (Charleston, ME) — second Maine listing: Farmer Dan Kaplan's farm selling all-natural beef raised without antibiotics or growth hormones on rotationally grazed pasture (500 acres per its About page), shipped frozen via FedEx to 27 states. Gaps: beef breed not named, not certified organic (per FAQ), site also sells partner-farm pork/poultry/seafood, no beef prices recorded, multiple phone numbers on site (used 207-897-1780). Re-checked two stalest listings (Certified Piedmontese, Whispering Pines Ranch; last_checked 2026-11-28): whisperingpinesranchllc.com loads (200); Certified Piedmontese's listed URL (piedmontese.com) loads (200) and is live. Re-verified all 3 deals (Long Hill $180, Mossyrock $395, Oreganic $199). Prime rib board refreshed: USDA retail bone-in regular conventional $12.91/lb, report date 2026-11-27 (unchanged from prior run). Total: 117 ranches, 3 deals, 210 sitemap URLs.
 - 📅 **Nov 29, 2026 PT nightly ship:** Added **Brough Ranch** (Wells, NV) — second Nevada listing: Five-generation Clover Valley family ranch (since 1947) raising Wagyu (at least 75% Wagyu, including breeding female "Moofin") and Angus cattle. Pasture-raised and grain-finished in the foothills of the East Humboldt Mountains. Founded Brough Ranch Beef in 2020 by Jordan and Kari Brough to sell heritage-raised meat directly to consumers. USDA-certified processing in Lewiston, Utah. Sells steaks, ground beef, roasts, jerky, hot dogs, quarter/half/whole beef. Ships nationwide and delivers across Nevada. Phone 775-407-0039. Nevada hub now shows 2 ranches (Rafter 9 Ranch + Brough Ranch). Wagyu hub shows 26 ranches (up from 25). Re-checked two stalest listings (Mossyrock Wagyu, Wisconsin Meadows; both last_checked 2026-10-04): mossyrockwagyu.com (200), wisconsinmeadows.com (200), both live and updated last_checked to 2026-11-29. Re-verified all 3 active deals still live with both prices: Long Hill 15 lb ground $180 (regular $195), Mossyrock WAGYU BBQ BOX $395 (regular $475), Oreganic Crockpot Comfort Box $199 (regular $229) — updated verified_at to 2026-11-29. Prime rib board refreshed via `scripts/update_prime_rib.py`: USDA retail sources failed (need pdftotext or pypdf); multiple ranch sources hit rate limits (429 Too Many Requests) — script kept prior values per design. Failed sources: retail PDFs, john-henrys-meats, pacific-rogue-wagyu, grand-view-beef, oak-barn-beef, hawks-hill, stemple-creek-ranch, starwalker-organic-farms, mariposa-ranch, sunset-ridge-beef, koopmann-family-beef. Total: 118 ranches, 3 deals, 211 sitemap URLs.
+- 📅 **Nov 30, 2026 PT nightly ship:** Added **Gonsoulin Land and Cattle** (New Iberia, LA; 6110 Loreauville Road, New Iberia, LA 70563) — second Louisiana listing. Family ranch raising cattle since 1770 (Jean Francios de Gonsoulin registered the F2 brand in St Martin Parish in 1770). Grass-fed business started in 2006 by Dr. Shannon Gonsoulin, DVM. American Grassfed Association certified (producer #0224) with on-site inspections. Cattle are 100% grass-fed and grass-finished, raised with no antibiotics or growth hormones, worked on horseback in a low-stress environment. Beef is dry-aged 14-21 days and vacuum-packed, flash-frozen same day without chemical preservatives. Sells steaks (ribeye $22.25, filet mignon $34.20), ground beef (80/20, $9/lb), chuck roast ($34.60), stew meat ($8.75), bundles (Ranch Bundle Box from $75, BBQ Bundle $215), and custom beef (quarter/half/whole by deposit $100). Farm Store at 6110 Loreauville Road, New Iberia, LA 70563 (Mon-Fri 9am-6pm, Sat 8am-noon); also at Lafayette Farmers & Artisans Market and Red Stick Farmer's Market (Baton Rouge) on Saturdays 8am-12pm. Ships within Louisiana; free local delivery on orders over $150. Phone 337-577-9160, sales@glcranch.com. Louisiana hub now shows 2 ranches (Brookshire Farm in Abbeville + Gonsoulin Land and Cattle in New Iberia). Re-verified all 3 active deals unchanged: Long Hill 15 lb ground $180 (regular $195), Mossyrock WAGYU BBQ BOX $395 (regular $475), Oreganic Crockpot Comfort Box $199 (regular $229). Prime rib board refreshed via `scripts/update_prime_rib.py` (exit 1, 15 source errors): USDA retail bone-in rib roast regular conventional $12.91/lb (report date 2026-11-27, unchanged from Nov 29 run). Failed ranch sources due to rate limiting (429 Too Many Requests): john-henrys-meats, pacific-rogue-wagyu, five-marys-ranch, grand-view-beef, oak-barn-beef, heartbrand-beef, hawks-hill, starwalker-organic-farms, mariposa-ranch, sunset-ridge-beef, koopmann-family-beef, parker-pastures (kept prior values per design). Total: 119 ranches, 3 deals, 212 sitemap URLs.

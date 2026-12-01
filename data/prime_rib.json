@@ -614,31 +614,31 @@
  },
  "wholesale": {
   "daily": {
-   "report_date": "2026-11-27",
+   "report_date": "2026-11-30",
    "session": "afternoon",
    "id": "LM_XB403",
-   "primal_rib_choice_cwt": 689.54,
-   "primal_rib_select_cwt": 642.9,
+   "primal_rib_choice_cwt": 707.14,
+   "primal_rib_select_cwt": 643.27,
    "ribeye_lipon_bonein_choice": {
-    "trades": 4,
-    "pounds": 41636,
-    "low_cwt": 1451.17,
-    "high_cwt": 1555.0,
-    "avg_cwt": 1452.18
+    "trades": 10,
+    "pounds": 11575,
+    "low_cwt": 1435.0,
+    "high_cwt": 1484.45,
+    "avg_cwt": 1460.87
    },
    "source": "USDA AMS Market News, National Daily Boxed Beef Cutout and Cuts - Negotiated Sales (LM_XB403)",
    "url": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "pdf": "https://www.ams.usda.gov/mnreports/ams_2453.pdf"
   },
   "prime": {
-   "report_date": "2026-11-23",
+   "report_date": "2026-11-30",
    "id": "LM_XB456",
    "ribeye_lipon_bonein_prime": {
-    "trades": 111,
-    "pounds": 176107,
-    "low_cwt": 1413.0,
-    "high_cwt": 1906.0,
-    "avg_cwt": 1627.97
+    "trades": 95,
+    "pounds": 204073,
+    "low_cwt": 1435.0,
+    "high_cwt": 1885.7,
+    "avg_cwt": 1671.36
    },
    "source": "USDA AMS Market News, National Weekly Boxed Beef Cuts for Prime Product - Negotiated Sales (LM_XB456)",
    "url": "https://mymarketnews.ams.usda.gov/viewReport/2460",
@@ -1073,7 +1073,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "stale": true
   },
   {
    "slug": "five-marys-ranch",
@@ -1163,7 +1164,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "stale": true
   },
   {
    "slug": "grand-view-beef",
@@ -1281,7 +1283,8 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "stale": true
   },
   {
    "slug": "hawks-hill",
@@ -1664,7 +1667,7 @@
     {
      "title": "3-Bone Prime Rib Roast (Pre-Order / Ships Dec 15th)",
      "price": 249.0,
-     "available": true,
+     "available": false,
      "lb_low": 6.0,
      "lb_high": 7.0,
      "per_lb_low": 35.57,
@@ -1675,7 +1678,7 @@
     {
      "title": "4-Bone Prime Rib Roast (Pre-Order / Ships Dec 15th)",
      "price": 299.0,
-     "available": true,
+     "available": false,
      "lb_low": 8.0,
      "lb_high": 9.0,
      "per_lb_low": 33.22,
@@ -1707,8 +1710,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-28",
-   "stale": true
+   "checked": "2026-12-01"
   },
   {
    "slug": "starwalker-organic-farms",
@@ -2423,7 +2425,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "slug": "koopmann-family-beef",
@@ -2487,19 +2489,18 @@
    "stale": true
   }
  ],
- "generated_at": "2026-11-30T04:47:23+00:00",
+ "generated_at": "2026-12-01T04:40:03+00:00",
  "errors": [
-  "retail: need pdftotext (poppler-utils) or pypdf to read USDA PDFs",
-  "daily cutout: need pdftotext (poppler-utils) or pypdf to read USDA PDFs",
-  "prime cuts: need pdftotext (poppler-utils) or pypdf to read USDA PDFs",
   "ranch john-henrys-meats: GET https://johnhenrys.net/products/prime-rib-bone-in.js failed: HTTP Error 429: Too Many Requests",
   "ranch john-henrys-meats: GET https://johnhenrys.net/products/prime-rib-boneless.js failed: HTTP Error 429: Too Many Requests",
   "ranch pacific-rogue-wagyu: GET https://www.pacificroguewagyu.com/products/prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
+  "ranch five-marys-ranch: GET https://fivemarysmeats.com/products/waitlist-4-pr.js failed: HTTP Error 429: Too Many Requests",
+  "ranch five-marys-ranch: GET https://fivemarysmeats.com/products/waitlist-pr.js failed: HTTP Error 429: Too Many Requests",
   "ranch grand-view-beef: GET https://www.grandviewbeef.com/products/grass-fed-prime-rib-boneless.js failed: HTTP Error 429: Too Many Requests",
   "ranch oak-barn-beef: GET https://oakbarnbeef.com/products/boneless-prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
+  "ranch heartbrand-beef: GET https://heartbrandbeef.com/products/boneless-prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
   "ranch hawks-hill: GET https://hawkshillranchwagyu.com/products/100-full-blood-wagyu-boneless-prime-rib.js failed: HTTP Error 429: Too Many Requests",
   "ranch hawks-hill: GET https://hawkshillranchwagyu.com/products/100-full-blood-wagyu-bone-in-prime-rib.js failed: HTTP Error 429: Too Many Requests",
-  "ranch stemple-creek-ranch: GET https://stemplecreek.com/products/beef-prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
   "ranch starwalker-organic-farms: GET https://starwalkerorganicfarms.com/products/prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
   "ranch mariposa-ranch: GET https://mariposaranch.com/products/prime-rib-roast.js failed: HTTP Error 429: Too Many Requests",
   "ranch sunset-ridge-beef: GET https://sunsetridgebeef.com/products/holiday-prime-rib-bone-in.js failed: HTTP Error 429: Too Many Requests",
