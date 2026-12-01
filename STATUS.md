@@ -1,11 +1,11 @@
 # Acre & Plate - Status
 
-**Last Updated:** November 29, 2026  
+**Last Updated:** November 30, 2026  
 **Build Status:** ✅ Passing
 
 ## Site Statistics
 
-- **Total Ranches:** 118
+- **Total Ranches:** 119
 - **Beyond Beef Farms:** 2 (kept out of the ranch count and state hubs)
 - **Ranch Contact Sheet:** 28 of 38 have public business emails (74%)
 - **Active Deals:** 3
@@ -26,7 +26,7 @@
 - **Iowa Ranches:** 2
 - **Kansas Ranches:** 2
 - **Kentucky Ranches:** 2
-- **Louisiana Ranches:** 1
+- **Louisiana Ranches:** 2
 - **Maine Ranches:** 2
 - **Maryland Ranches:** 2
 - **Massachusetts Ranches:** 2
@@ -65,7 +65,7 @@
 - **Wisconsin Ranches:** 2
 - **Wyoming Ranches:** 3
 - **Ohio Ranches:** 2
-- **Total Pages:** 211 public URLs in `sitemap.xml`
+- **Total Pages:** 212 public URLs in `sitemap.xml`
 
 ## Pages Built
 
