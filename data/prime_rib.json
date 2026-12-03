@@ -614,17 +614,17 @@
  },
  "wholesale": {
   "daily": {
-   "report_date": "2026-12-01",
+   "report_date": "2026-12-02",
    "session": "afternoon",
    "id": "LM_XB403",
-   "primal_rib_choice_cwt": 717.83,
-   "primal_rib_select_cwt": 645.24,
+   "primal_rib_choice_cwt": 715.6,
+   "primal_rib_select_cwt": 648.59,
    "ribeye_lipon_bonein_choice": {
-    "trades": 19,
-    "pounds": 21188,
-    "low_cwt": 1451.75,
-    "high_cwt": 1554.0,
-    "avg_cwt": 1495.47
+    "trades": 14,
+    "pounds": 23360,
+    "low_cwt": 1455.0,
+    "high_cwt": 1515.0,
+    "avg_cwt": 1466.05
    },
    "source": "USDA AMS Market News, National Daily Boxed Beef Cutout and Cuts - Negotiated Sales (LM_XB403)",
    "url": "https://mymarketnews.ams.usda.gov/viewReport/2453",
@@ -789,7 +789,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "john-henrys-meats",
@@ -934,7 +934,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "pacific-rogue-wagyu",
@@ -980,7 +980,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "five-marys-ranch",
@@ -1070,7 +1070,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "five-marys-ranch",
@@ -1160,7 +1160,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "grand-view-beef",
@@ -1206,7 +1206,7 @@
     }
    ],
    "price_note": "Pre-order: the listing is a $100 deposit; the ranch sets the final price by weighing each roast.",
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "oak-barn-beef",
@@ -1252,7 +1252,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "heartbrand-beef",
@@ -1276,7 +1276,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "hawks-hill",
@@ -1399,7 +1399,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "hawks-hill",
@@ -1599,7 +1599,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "stemple-creek-ranch",
@@ -1700,7 +1700,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "starwalker-organic-farms",
@@ -1911,7 +1911,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "mariposa-ranch",
@@ -2287,7 +2287,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "sunset-ridge-beef",
@@ -2388,7 +2388,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "home-place-pastures",
@@ -2412,7 +2412,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "koopmann-family-beef",
@@ -2436,7 +2436,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "slug": "parker-pastures",
@@ -2471,9 +2471,9 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   }
  ],
- "generated_at": "2026-12-01T20:28:59-08:00",
+ "generated_at": "2026-12-02T20:31:46-08:00",
  "errors": []
 }
