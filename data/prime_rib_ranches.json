@@ -68,8 +68,7 @@
     "match": "Boneless",
     "text": "Price: $45/lb boneless",
     "value": 45.0
-   },
-   "price_note": "Pre-order: the listing is a $100 deposit; the ranch sets the final price by weighing each roast."
+   }
   },
   {
    "slug": "oak-barn-beef",
