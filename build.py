@@ -2634,7 +2634,7 @@ def main():
         "New Hampshire Ranches",
         "new-hampshire",
         lambda l: l.get('state') == 'NH',
-        "New Hampshire farms raising 100% grass-fed, grass-finished Scottish Highland beef and bison, with a year-round farm store in Warner and frozen shipping across the continental U.S."
+        "New Hampshire farms selling grass-fed beef direct: Scottish Highland beef and bison from Warner with frozen shipping across the continental U.S., and Galloway whole, half and quarter shares from Francestown with pickup at the farm."
     )
     
     build_hub_page(

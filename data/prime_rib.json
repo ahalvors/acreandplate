@@ -614,17 +614,17 @@
  },
  "wholesale": {
   "daily": {
-   "report_date": "2026-12-02",
+   "report_date": "2026-12-03",
    "session": "afternoon",
    "id": "LM_XB403",
-   "primal_rib_choice_cwt": 715.6,
-   "primal_rib_select_cwt": 648.59,
+   "primal_rib_choice_cwt": 715.56,
+   "primal_rib_select_cwt": 648.65,
    "ribeye_lipon_bonein_choice": {
-    "trades": 14,
-    "pounds": 23360,
-    "low_cwt": 1455.0,
+    "trades": 24,
+    "pounds": 188489,
+    "low_cwt": 1375.0,
     "high_cwt": 1515.0,
-    "avg_cwt": 1466.05
+    "avg_cwt": 1484.13
    },
    "source": "USDA AMS Market News, National Daily Boxed Beef Cutout and Cuts - Negotiated Sales (LM_XB403)",
    "url": "https://mymarketnews.ams.usda.gov/viewReport/2453",
@@ -789,7 +789,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "john-henrys-meats",
@@ -934,7 +934,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "pacific-rogue-wagyu",
@@ -980,7 +980,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "five-marys-ranch",
@@ -1070,7 +1070,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "five-marys-ranch",
@@ -1160,53 +1160,184 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "grand-view-beef",
    "name": "Grand View Beef",
    "state": "IA",
-   "product": "Grass Fed Prime Rib (Bone In OR Boneless) PRE-ORDER ONLY - READ PRODUCT DESCRIPTION",
+   "product": "Grass Fed Prime Rib (Boneless)",
    "cut": null,
    "url": "https://www.grandviewbeef.com/products/grass-fed-prime-rib-boneless",
    "available": true,
    "variants": [
     {
-     "title": "Half Boneless Rib Loin DEPOSIT",
-     "price": 100.0,
+     "title": "3.3 lb Half Boneless Prime Rib",
+     "price": 148.5,
      "available": true,
-     "lb_low": null,
-     "lb_high": null,
+     "lb_low": 3.3,
+     "lb_high": 3.3,
      "per_lb_low": 45.0,
      "per_lb_high": 45.0,
      "approx": false,
-     "basis": "product page: Price: $45/lb boneless"
+     "basis": "variant title"
     },
     {
-     "title": "Full Boneless Rib Loin DEPOSIT",
-     "price": 100.0,
+     "title": "3.4 lb Half Boneless Prime Rib",
+     "price": 153.0,
      "available": true,
-     "lb_low": null,
-     "lb_high": null,
+     "lb_low": 3.4,
+     "lb_high": 3.4,
      "per_lb_low": 45.0,
      "per_lb_high": 45.0,
      "approx": false,
-     "basis": "product page: Price: $45/lb boneless"
+     "basis": "variant title"
     },
     {
-     "title": "11.4 Bone-In",
-     "price": 456.0,
+     "title": "3.5 lb Half Boneless Prime Rib",
+     "price": 157.5,
+     "available": true,
+     "lb_low": 3.5,
+     "lb_high": 3.5,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
+    },
+    {
+     "title": "3.8 lb Half Boneless Prime Rib",
+     "price": 171.0,
+     "available": true,
+     "lb_low": 3.8,
+     "lb_high": 3.8,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
+    },
+    {
+     "title": "3.9 lb Half Boneless Prime Rib",
+     "price": 175.5,
      "available": false,
-     "lb_low": null,
-     "lb_high": null,
-     "per_lb_low": null,
-     "per_lb_high": null,
+     "lb_low": 3.9,
+     "lb_high": 3.9,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
      "approx": false,
-     "basis": null
+     "basis": "variant title"
+    },
+    {
+     "title": "4.1 lb Half Boneless Prime Rib",
+     "price": 184.5,
+     "available": true,
+     "lb_low": 4.1,
+     "lb_high": 4.1,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
+    },
+    {
+     "title": "4.5 lb Half Boneless Prime Rib",
+     "price": 202.5,
+     "available": true,
+     "lb_low": 4.5,
+     "lb_high": 4.5,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
+    },
+    {
+     "title": "4.7 lb Half Boneless Prime Rib",
+     "price": 211.5,
+     "available": true,
+     "lb_low": 4.7,
+     "lb_high": 4.7,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
+    },
+    {
+     "title": "7.2 lb Whole Boneless Prime Rib",
+     "price": 324.0,
+     "available": true,
+     "lb_low": 7.2,
+     "lb_high": 7.2,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
+    },
+    {
+     "title": "7.4 lb Whole Boneless Prime Rib",
+     "price": 333.0,
+     "available": true,
+     "lb_low": 7.4,
+     "lb_high": 7.4,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
+    },
+    {
+     "title": "7.6 lb Whole Boneless Prime Rib",
+     "price": 342.0,
+     "available": true,
+     "lb_low": 7.6,
+     "lb_high": 7.6,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
+    },
+    {
+     "title": "7.9 lb Whole Boneless Prime Rib",
+     "price": 355.5,
+     "available": true,
+     "lb_low": 7.9,
+     "lb_high": 7.9,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
+    },
+    {
+     "title": "8.1 lb Whole Boneless Prime Rib",
+     "price": 364.5,
+     "available": true,
+     "lb_low": 8.1,
+     "lb_high": 8.1,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
+    },
+    {
+     "title": "8.2 lb Whole Boneless Prime Rib",
+     "price": 369.0,
+     "available": true,
+     "lb_low": 8.2,
+     "lb_high": 8.2,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
+    },
+    {
+     "title": "8.4 lb Whole Boneless Prime Rib",
+     "price": 378.0,
+     "available": true,
+     "lb_low": 8.4,
+     "lb_high": 8.4,
+     "per_lb_low": 45.0,
+     "per_lb_high": 45.0,
+     "approx": false,
+     "basis": "variant title"
     }
    ],
-   "price_note": "Pre-order: the listing is a $100 deposit; the ranch sets the final price by weighing each roast.",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "oak-barn-beef",
@@ -1252,7 +1383,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "heartbrand-beef",
@@ -1276,7 +1407,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "hawks-hill",
@@ -1399,7 +1530,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "hawks-hill",
@@ -1599,7 +1730,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "stemple-creek-ranch",
@@ -1657,7 +1788,7 @@
     {
      "title": "3-Bone Prime Rib Roast (Pre-Order / Ships Dec 15th)",
      "price": 249.0,
-     "available": false,
+     "available": true,
      "lb_low": 6.0,
      "lb_high": 7.0,
      "per_lb_low": 35.57,
@@ -1700,7 +1831,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "starwalker-organic-farms",
@@ -1911,7 +2042,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "mariposa-ranch",
@@ -2287,7 +2418,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "sunset-ridge-beef",
@@ -2388,7 +2519,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "home-place-pastures",
@@ -2412,7 +2543,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "koopmann-family-beef",
@@ -2436,7 +2567,7 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "slug": "parker-pastures",
@@ -2471,9 +2602,9 @@
     }
    ],
    "price_note": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   }
  ],
- "generated_at": "2026-12-02T20:31:46-08:00",
+ "generated_at": "2026-12-03T20:35:02-08:00",
  "errors": []
 }
