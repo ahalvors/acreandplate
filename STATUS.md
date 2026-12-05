@@ -1,11 +1,11 @@
 # Acre & Plate - Status
 
-**Last Updated:** December 2, 2026  
+**Last Updated:** December 4, 2026  
 **Build Status:** ✅ Passing
 
 ## Site Statistics
 
-- **Total Ranches:** 121
+- **Total Ranches:** 123
 - **Beyond Beef Farms:** 2 (kept out of the ranch count and state hubs)
 - **Ranch Contact Sheet:** 28 of 38 have public business emails (74%)
 - **Active Deals:** 3
@@ -40,7 +40,7 @@
 - **South Carolina Ranches:** 2
 - **California Ranches:** 22
 - **Colorado Ranches:** 2
-- **Connecticut Ranches:** 1
+- **Connecticut Ranches:** 2
 - **Delaware Ranches:** 1
 - **Florida Ranches:** 2
 - **Idaho Ranches:** 2
@@ -65,7 +65,7 @@
 - **Wisconsin Ranches:** 2
 - **Wyoming Ranches:** 3
 - **Ohio Ranches:** 2
-- **Total Pages:** 214 public URLs in `sitemap.xml`
+- **Total Pages:** 216 public URLs in `sitemap.xml`
 
 ## Pages Built
 
@@ -88,7 +88,7 @@
 - ✅ Hawaii hub (`/hawaii/`) - 1 ranch
 - ✅ Massachusetts hub (`/massachusetts/`) - 2 ranches
 - ✅ New Hampshire hub (`/new-hampshire/`) - 1 ranch
-- ✅ Connecticut hub (`/connecticut/`) - 1 ranch
+- ✅ Connecticut hub (`/connecticut/`) - 2 ranches
 - ✅ Rhode Island hub (`/rhode-island/`) - 1 ranch
 - ✅ New Jersey hub (`/new-jersey/`) - 1 ranch
 - ✅ New Mexico hub (`/new-mexico/`) - 2 ranches
@@ -542,3 +542,4 @@ For Featured Ranch setup, see `FEATURED.md` (or `/featured/` page).
 - 📅 **Dec 1, 2026 PT nightly ship:** Added **Sebago Lake Ranch** (Gorham, ME) — third Maine listing: 100% grass-fed herd on pasture (hay in winter, free-choice minerals; no hormones or antibiotics in feed, per the ranch); quarter/half/whole animals go to slaughter June–August, individual cuts often available; email-only ordering (sebagolakeranch@gmail.com) with invoice and pickup by appointment, $100 minimum. Gaps: breed not named, no public phone, no shipping stated, no prices recorded, no certifications claimed. Prime rib board refreshed via scripts/update_prime_rib.py (run on the box with poppler): USDA retail bone-in regular conventional $12.91/lb, report date 2026-11-27 (unchanged); wholesale daily report 2026-12-01. Deals not re-verified tonight (3 active, last verified Nov 30). Total: 120 ranches, 3 deals, 213 sitemap URLs.
 - 📅 **Dec 2, 2026 PT nightly ship:** Added **Date Creek Ranch** (Wickenburg, AZ) — second Arizona listing: serving Arizona families since 1978; 100% grass-fed and grass-finished Arizona-raised beef (also pastured pork and lamb). Animals grass-fed and hormone free on native forages, irrigated pasture, occasionally some hay; no antibiotics, steroids or hormones (ranch's words). Sold by quarter (typically 115-140 lb packaged), half (260-300 lb), whole (380-480 lb) and boxes (45 lb+); quarter uses standard cutting list, halves/wholes can customize. Dry-aged 8-10 days by processor (Carls Custom Meats). $299 deposit when ordering puts you on first-come waiting list; can take up to 10-12 weeks because animal isn't processed until order is placed. Ranch says no ice at pickup. Customers pick up at scheduled meet-up stops (Phoenix, Prescott Valley, Camp Verde, Wickenburg) on posted dates; ranch does not allow drop-ins. Shop at datecreekranch.shop. Contact: savannah@datecreekranch.com; phone (928) 231-9058 (Ryan), (602) 527-9369 (Savannah); physical 5 Date Creek Ranch Rd, Wickenburg AZ 85358. Arizona hub now shows 2 ranches (Arizona Grass Raised Beef + Date Creek Ranch). Gaps: shop FAQ lists breeds as Brahman crosses, Angus crosses, Devon crosses, Hereford crosses, and Gelvieh bulls (left out of breed filters because the ranch says crosses). No shipping; pickup at scheduled stops. No share prices recorded. Ranch pages differ on some figures: quarter packaged weight is 115-140 lb on the grass-fed beef page, 110-140 lb on the homepage, and 110-130 lb on the shop quarter page; half is 260-300 lb on the homepage and 240-280 lb on the shop half page; dry-aging is 8-10 days on the grass-fed beef page and 10-12 days on shop product pages; deposit is $299 for a quarter, $399 for a half, and $599 for a whole on the shop, while the grass-fed beef page says a $299 deposit is required when ordering. Listing uses the grass-fed beef page and homepage figures. Re-verified all 3 active deals still live with correct prices: Long Hill 15 lb ground $180 (regular $195), Mossyrock WAGYU BBQ BOX $395 (regular $475), Oreganic Crockpot Comfort Box $199 (regular $229). Prime rib board refreshed via patch from scripts/update_prime_rib.py (run on box with poppler): USDA retail bone-in regular conventional $12.91/lb, report date 2026-11-27 (unchanged); wholesale daily report 2026-12-02. Total: 121 ranches, 3 deals, 214 sitemap URLs.
 - 📅 **Dec 3, 2026 PT nightly ship:** Added **BuckleDown Farm** (Francestown, NH) — second New Hampshire listing: Galloway cattle (farm calls it an ancient heritage breed), grass fed their entire lives on open pasture; grain fillers, antibiotics and GMOs never used (per the farm). Sold as whole, half and quarter shares at $8.50/lb hot hanging weight (typically ~750 lb hanging, ~500 lb finished meat); processed to order; $300 non-refundable deposit (cash or check) reserves a place; pickup at the farm. Contact jack@buckledownfarm.com, 603-546-5835, 85 Palmer Rd, Francestown NH 03043. Gaps: no shipping policy, certifications or per-cut prices published; site footer copyright 2021. New Hampshire hub copy updated (now 2 ranches). Re-checked the two stalest listings (Grant Cattle Company, Quinn) — sites load; last_checked set to 2026-12-03. Re-verified all 3 deals live with prices unchanged: Long Hill 15 lb ground $180 (regular $195), Mossyrock WAGYU BBQ BOX $395 (regular $475), Oreganic Crockpot Comfort Box $199 (regular $229). Prime rib board refreshed via scripts/update_prime_rib.py on the box (exit 0, 0 source errors): USDA retail bone-in regular conventional $12.91/lb, report date 2026-11-27 (unchanged). Removed a stale Grand View Beef note on the prime rib board that said the listing is a $100 deposit; the ranch product page now titles the roast Grass Fed Prime Rib (Boneless) and lists weight-specific prices at $45/lb. Total: 122 ranches, 3 deals, 215 sitemap URLs.
+- 📅 **Dec 4, 2026 PT nightly ship:** Added **Provider Farm** (Salem, CT) — second Connecticut listing: 100% grass-fed, pasture-raised beef from a small herd of six to ten cows, primarily Red Devons (farm calls them an ancient breed). Quarters and halves at $7/lb hanging weight to the farm plus Salem Prime Cuts butchering ($1.30/lb hanging weight + $40 per quarter / $80 per half); deposits $250 quarter / $500 half plus a signed purchase agreement; 2026 shares listed as available November 2026, limited supply with a waitlist. Contact info@providerfarm.com, 860-705-3673, 30 Woodbridge Rd, Salem CT 06420. Gaps: pickup/shipping details not published; no certifications stated for the beef; page says Copyright 2021 and the farm also runs a vegetable CSA. Connecticut hub copy updated (now 2 ranches). Re-checked the two stalest listings: The Log Cabin Ranch (IL) loads — farm store hours updated to Mon-Fri 8:30-5:30 / Sat 9-3 and the order cutoff on the site is now Saturday midnight; Hook & Cleaver Ranch (CA/AZ) loads, still ships nationwide with 3 retail shops, phone unchanged. last_checked set to 2026-12-04. Re-verified all 3 deals live with prices unchanged: Long Hill 15 lb ground $180 (regular $195), Mossyrock WAGYU BBQ BOX $395 (regular $475), Oreganic Crockpot Comfort Box $199 (regular $229). Prime rib board refreshed via scripts/update_prime_rib.py on the box (exit 0, 0 source errors): USDA retail bone-in regular conventional $7.26/lb (current week, 224 stores; prior week $12.91/lb across 8,226 stores — a thin sample this week), report date 2026-12-04. Total: 123 ranches, 3 deals, 216 sitemap URLs.
