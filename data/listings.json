@@ -341,7 +341,7 @@
       "shipping": "Walk-in retail shops (Temecula, Murrieta, Lake Havasu); also ships nationwide",
       "phone": "888-879-2498",
       "description": "Free-range on 250,000 acres of Idaho pasture. Three retail butcher shop locations, Mon-Fri 10am-5pm.",
-      "last_checked": "2026-10-06"
+      "last_checked": "2026-12-04"
     },
     {
       "slug": "chapel-hill",
@@ -1239,11 +1239,11 @@
         "boxes",
         "beef shares"
       ],
-      "shipping": "Ships nationwide via UPS or Farmstead Foods (contiguous 48 states); overnight or 2-day shipping; orders by Tuesday midnight ship before weekend",
+      "shipping": "Ships nationwide via UPS or Farmstead Foods (contiguous 48 states); overnight or 2-day shipping; orders placed by Saturday midnight arrive by the following weekend",
       "phone": "618-927-7711",
-      "note": "On-farm store Monday-Friday 7:30AM-5:30PM, Saturday 9AM-4PM. Carbondale Farmers Market Saturdays 8am-12pm (April-Nov). Processor pickup available in Anna, IL. Also sells pastured heritage pork (Red Wattle and Tamworth breeds).",
+      "note": "On-farm store Monday-Friday 8:30AM-5:30PM, Saturday 9AM-3PM (farm store hours as shown on the farm site 2026-12-04). Carbondale Farmers Market Saturdays 8am-12pm (April-Nov). Processor pickup available in Anna, IL. Also sells pastured heritage pork (Red Wattle and Tamworth breeds).",
       "description": "Small family farm (David Brubaker) in Southern Illinois raising 100% grass-fed and grass-finished beef with regenerative practices. Cattle on non-GMO pastures with rotational grazing. Antibiotic-free, hormone-free, mRNA-free, GMO-free, corn-free, soy-free. Ships nationwide via UPS or local delivery, with on-farm store and farmers market presence.",
-      "last_checked": "2026-10-05"
+      "last_checked": "2026-12-04"
     },
     {
       "slug": "flying-b-beef",
@@ -2793,6 +2793,26 @@
       "description": "Small family farm in Francestown, NH raising Galloway cattle on open pasture, purchased in 2015. Beef is sold in whole, half and quarter shares priced at $8.50 per pound of hot hanging weight; cows typically yield about 750 lb hanging weight, roughly 500 lb of finished vacuum-sealed meat. Processed to order to your specifications; a $300 non-refundable deposit (cash or check) reserves your place, and the full invoice follows based on the actual weight.",
       "note": "Contact: jack@buckledownfarm.com; 85 Palmer Rd, Francestown, NH 03043. Farm does not publish a shipping policy, certifications, or individual cut prices. Details verified from buckledownfarm.com on 2026-12-03.",
       "last_checked": "2026-12-03"
+    },
+    {
+      "slug": "provider-farm",
+      "name": "Provider Farm",
+      "url": "https://www.providerfarm.com/",
+      "state": "CT",
+      "city": "Salem",
+      "genetics": "100% grass-fed beef raised on pasture around the farm in Salem, CT. A small herd of six to ten cows, primarily Red Devons, which the farm describes as an ancient breed from the English county of Devon",
+      "breeds": [
+        "red devon"
+      ],
+      "products": [
+        "quarter beef shares",
+        "half beef shares"
+      ],
+      "shipping": "Not stated. Shares are custom-cut through Salem Prime Cuts; the farm does not publish pickup or shipping details on its beef page",
+      "phone": "860-705-3673",
+      "description": "Salem, Connecticut farm that sells 100% grass-fed, pasture-raised beef quarters and halves directly to its community. Shares are priced at $7/lb of hanging weight to the farm, plus Salem Prime Cuts butchering at $1.30/lb of hanging weight and a $40 per quarter or $80 per half butcher fee (about $8.30/lb plus the fee). Expected hanging weight is 100-200 lb per quarter. A deposit ($250 per quarter, $500 per half) and a signed purchase agreement secure a share, with the balance due after hanging weight is known.",
+      "note": "Contact: info@providerfarm.com; 30 Woodbridge Rd, Salem, CT 06420. The 2026 shares were listed as available in November 2026 with limited supply and a waitlist (hannah@providerfarm.com); ask the farm about the next round. The farm also runs a vegetable CSA; no organic or third-party certification is stated for the beef. Details verified from providerfarm.com on 2026-12-04.",
+      "last_checked": "2026-12-04"
     }
   ]
 }

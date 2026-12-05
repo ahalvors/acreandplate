@@ -2620,7 +2620,7 @@ def main():
         "Connecticut Ranches",
         "connecticut",
         lambda l: l.get('state') == 'CT',
-        "Connecticut farms selling 100% grass-fed, grass-finished beef direct, with on-farm pickup by appointment and delivery routes across southern New England."
+        "Connecticut farms selling 100% grass-fed beef direct to customers, from a North Stonington farm with on-farm pickup by appointment to a Salem farm selling custom-cut quarters and halves."
     )
     
     build_hub_page(
